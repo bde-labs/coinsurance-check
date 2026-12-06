@@ -1,0 +1,162 @@
+{
+  "form_edition": "CP0010-1012",
+  "occurrence_date": "2026-05-27",
+  "deductible": "250.00",
+  "policy_expiry": "2026-12-31",
+  "items": [
+    {
+      "id": "A",
+      "kind": "building",
+      "value_at_loss": "250000.00",
+      "loss": "40000.00",
+      "limit_id": "L1",
+      "valuation": "acv",
+      "rc_cost": "0.00",
+      "acv": "0.00",
+      "amount_spent": "0.00",
+      "repaired_date": null,
+      "rc_notice_date": null,
+      "vacant_days": 0
+    },
+    {
+      "id": "B",
+      "kind": "building",
+      "value_at_loss": "100000.00",
+      "loss": "60100.00",
+      "limit_id": "L2",
+      "valuation": "acv",
+      "rc_cost": "0.00",
+      "acv": "0.00",
+      "amount_spent": "0.00",
+      "repaired_date": null,
+      "rc_notice_date": null,
+      "vacant_days": 0
+    },
+    {
+      "id": "C",
+      "kind": "building",
+      "value_at_loss": "1000000.00",
+      "loss": "200000.00",
+      "limit_id": "L3",
+      "valuation": "acv",
+      "rc_cost": "0.00",
+      "acv": "0.00",
+      "amount_spent": "0.00",
+      "repaired_date": null,
+      "rc_notice_date": null,
+      "vacant_days": 0
+    },
+    {
+      "id": "D",
+      "kind": "building",
+      "value_at_loss": "120000.00",
+      "loss": "120000.00",
+      "limit_id": "L4",
+      "valuation": "rc",
+      "rc_cost": "120000.00",
+      "acv": "90000.00",
+      "amount_spent": "110000.00",
+      "repaired_date": "2026-06-30",
+      "rc_notice_date": "2026-06-15",
+      "vacant_days": 0
+    },
+    {
+      "id": "E",
+      "kind": "bpp",
+      "value_at_loss": "400000.00",
+      "loss": "20000.00",
+      "limit_id": "L5",
+      "valuation": "acv",
+      "rc_cost": "0.00",
+      "acv": "0.00",
+      "amount_spent": "0.00",
+      "repaired_date": null,
+      "rc_notice_date": null,
+      "vacant_days": 0
+    },
+    {
+      "id": "F",
+      "kind": "bpp",
+      "value_at_loss": "600000.00",
+      "loss": "40000.00",
+      "limit_id": "L5",
+      "valuation": "acv",
+      "rc_cost": "0.00",
+      "acv": "0.00",
+      "amount_spent": "0.00",
+      "repaired_date": null,
+      "rc_notice_date": null,
+      "vacant_days": 0
+    }
+  ],
+  "limits": [
+    {
+      "id": "L1",
+      "amount": "100000.00",
+      "coinsurance_pct": "80",
+      "blanket": false
+    },
+    {
+      "id": "L2",
+      "amount": "80000.00",
+      "coinsurance_pct": "80",
+      "blanket": false
+    },
+    {
+      "id": "L3",
+      "amount": "900000.00",
+      "coinsurance_pct": "80",
+      "blanket": false,
+      "agreed_value": "1000000.00",
+      "agreed_value_expiry": "2026-12-31",
+      "limit_start_date": "2026-01-01"
+    },
+    {
+      "id": "L4",
+      "amount": "150000.00",
+      "coinsurance_pct": "80",
+      "blanket": false,
+      "inflation_guard_pct": "8",
+      "limit_start_date": "2026-01-01"
+    },
+    {
+      "id": "L5",
+      "amount": "600000.00",
+      "coinsurance_pct": "90",
+      "blanket": true
+    }
+  ],
+  "lender_profile": {
+    "kind": "none",
+    "insurable_value": "2000000.00",
+    "building_count": 4
+  },
+  "stated": {
+    "items": {
+      "A": {
+        "penalty_ratio": "0.5",
+        "payable": "19750.00"
+      },
+      "B": {
+        "penalty_ratio": "1",
+        "payable": "60100.00"
+      },
+      "C": {
+        "penalty_ratio": "0.9",
+        "payable": "180000.00"
+      },
+      "D": {
+        "penalty_ratio": "1",
+        "payable": "110000.00"
+      },
+      "E": {
+        "payable": "13333.33"
+      },
+      "F": {
+        "payable": "26666.67"
+      }
+    },
+    "total_payable": "409850.00",
+    "rc_holdback_released": "20000.00"
+  }
+}
